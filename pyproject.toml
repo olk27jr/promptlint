@@ -1,0 +1,10 @@
+[project]
+name = "promptlint"
+version = "0.2.0"
+description = "Rule based linter for prompt markdown files"
+authors = [{ name = "olk27jr" }]
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+promptlint = "promptlint.cli:main"
